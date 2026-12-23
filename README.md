@@ -26,7 +26,7 @@ Zero-key Python OSINT engine, 32-tool recon runner, HTTP workstation, and JSON-R
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/zoth-osint.git
+git clone https://github.com/NullAITech/zoth-osint.git
 cd zoth-osint
 
 # Start the local HTTP workstation on http://127.0.0.1:8149
